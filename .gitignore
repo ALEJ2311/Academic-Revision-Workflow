@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+private/
+inputs/
+results/
+resultados/
+*.docx
+*.pdf
+*.zip
+audit.json
